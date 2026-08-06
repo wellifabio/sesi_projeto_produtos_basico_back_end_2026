@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "nome": "Coca Cola",
+        "descricao": "Refrigerante de cola",
+        "preco": 5.00,
+        "quantidade": 100
+    },
+    {
+        "id": 2,
+        "nome": "Pepsi",
+        "descricao": "Refrigerante de cola",
+        "preco": 4.50,
+        "quantidade": 80
+    },
+    {
+        "id": 3,
+        "nome": "Fanta Laranja",
+        "descricao": "Refrigerante de laranja",
+        "preco": 4.00,
+        "quantidade": 60
+    },
+    {
+        "id": 4,
+        "nome": "Guaraná Antarctica",
+        "descricao": "Refrigerante de guaraná",
+        "preco": 4.50,
+        "quantidade": 90
+    }
+]
